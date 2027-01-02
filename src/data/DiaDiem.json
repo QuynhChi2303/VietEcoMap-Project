@@ -1,0 +1,50 @@
+[
+    {
+    "id": "location-dinh-doc-lap",
+    "name": "Dinh Độc Lập",
+    "category": "Di tích lịch sử",
+    "description": "Biểu tượng lịch sử đặc biệt gắn liền với kiến trúc hiện đại giữa khuôn viên xanh mát.",
+    "image": "/src/assets/places/dinh-doc-lap/ddl1-nay.webp",
+    "points": 100
+  },
+  {
+    "id": "location-nha-tho-duc-ba",
+    "name": "Nhà thờ Đức Bà",
+    "category": "Di tích lịch sử",
+    "description": "Kiệt tác kiến trúc Roman – Gothic bằng gạch đỏ Marseille hơn 140 năm tuổi",
+    "image": "/src/assets/places/nha-tho-duc-ba/ntdb1-nay.webp",
+    "points": 100
+  },
+  {
+    "id": "location-buu-dien-trung-tam-sai-gon",
+    "name": "Bưu điện Trung tâm Sài Gòn",
+    "category": "Di tích lịch sử",
+    "description": "Công trình kiến trúc cổ điển Pháp kết hợp nét chạm khắc Á Đông tinh tế.",
+    "image": "/src/assets/places/buu-dien-trung-tam/bdtt1-nay.webp",
+    "points": 100
+  },
+  {
+    "id": "location-ben-bach-dang",
+    "name": "Bến Bạch Đằng",
+    "category": "Ven sông",
+    "description": "Không gian công viên ven sông lộng gió, nơi ngắm hoàng hôn đẹp bậc nhất.",
+    "image": "/src/assets/places/ben-bach-dang/bbd1-nay.webp",
+    "points": 100
+  },
+  {
+    "id": "location-cau-ba-son",
+    "name": "Cầu Ba Son",
+    "category": "Ven sông",
+    "description": "Cây cầu dây văng hiện đại vươn mình trên sông Sài Gòn đầy ấn tượng.",
+    "image": "/src/assets/places/cau-ba-son/cbs1-nay.webp",
+    "points": 100
+  },
+  {
+    "id": "location-cong-vien-30-4",
+    "name": "Công viên 30/4",
+    "category": "Không gian xanh",
+    "description": "Thảm thực vật xanh rợp bóng cây cổ thụ giữa trung tâm văn hóa thành phố.",
+    "image": "/src/assets/places/cong-vien-30-4/cv-nay.webp",
+    "points": 100
+  }
+]

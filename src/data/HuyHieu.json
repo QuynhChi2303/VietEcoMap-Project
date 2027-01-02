@@ -1,0 +1,30 @@
+[
+    {
+        "id": "badge-1",
+        "name": "Bước chân đầu tiên",
+        "description": "...",
+        "icon": "footprints",
+        "unlocked": true
+    },
+    {
+        "id": "badge-2",
+        "name": "Người yêu di sản",
+        "description": "...",
+        "icon": "landmark",
+        "unlocked": true
+    },
+    {
+        "id": "badge-3",
+        "name": "Bạn của cây xanh",
+        "description": "Ghé công viên 30/4",
+        "icon": "trees",
+        "unlocked": false
+    },
+    {
+        "id": "badge-4",
+        "name": "Đại sứ Quận 1",
+        "description": "Hoàn thành 6 điểm",
+        "icon": "award",
+        "unlocked": false
+    }
+]

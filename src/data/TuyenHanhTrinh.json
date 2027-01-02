@@ -1,0 +1,32 @@
+[
+    {
+        "id": "route-1",
+        "name": "Tuyến di sản",
+        "locations": [
+            "location-dinh-doc-lap",
+            "location-buu-dien-trung-tam-sai-gon",
+            "location-nha-tho-duc-ba"
+        ],
+        "distance": 1
+    },
+    {
+        "id": "route-2",
+        "name": "Tuyến không gian xanh",
+        "locations": [
+            "location-dinh-doc-lap",
+            "location-cong-vien-30-4",
+            "location-nha-tho-duc-ba"
+        ],
+        "distance": 2
+    },
+    {
+        "id": "route-3",
+        "name": "Tuyến ven sông",
+        "locations": [
+            "location-buu-dien-trung-tam-sai-gon",
+            "location-ben-bach-dang",
+            "location-cau-ba-son"
+        ],
+        "distance": 3
+    }
+]
